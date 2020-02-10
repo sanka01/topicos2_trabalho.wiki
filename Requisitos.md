@@ -11,7 +11,11 @@
 • cadastrar categorias
 
 • editar categorias
+
 • Crud de forma de pagamento (cliente)
+
 • Comprar livros
+
 • Alugar livros
+
 • Adquirir assinatura para alugar livros
